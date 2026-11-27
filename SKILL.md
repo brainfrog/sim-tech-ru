@@ -79,7 +79,7 @@ The rules divide into two kinds. **Structural rules** describe sentence shape, a
 
 ### Long documents
 
-For a long document (an ADR, a design doc), add a «Термины» section before the first section that uses the terms (8.1.7). Define each term only from what the source states. Use the same term every time after the definition. Add a text diagram for a process with three or more stages when the source describes the stages in prose.
+For a long document (an ADR, a design doc), add a «Термины» section before the first section that uses the terms (8.1.7). Define each term only from what the source states. Use the same term every time after the definition.
 
 ## Scan Checklist
 
@@ -101,9 +101,9 @@ Items 1–6 are mechanical: you can point at the exact word. Item 7 needs readin
 2. Read the input once for meaning. Do not start rewriting before you understand what it must still say afterward.
 3. Walk it sentence by sentence. Flag every violation from the rule tables and every habit from the Scan Checklist. In УТР-flavored mode, flag the lexical rules but do not enforce them. For a mechanical first pass, run the linter:
    ```bash
-   python ~/.claude/skills/sim-tech-ru/scripts/utr-lint.py FILE
-   python ~/.claude/skills/sim-tech-ru/scripts/utr-lint.py --max-words 25 FILE   # УТР-flavored mode
-   python ~/.claude/skills/sim-tech-ru/scripts/utr-lint.py <<'EOF'
+   python ~/.Codex/skills/sim-tech-ru/scripts/utr-lint.py FILE
+   python ~/.Codex/skills/sim-tech-ru/scripts/utr-lint.py --max-words 25 FILE   # УТР-flavored mode
+   python ~/.Codex/skills/sim-tech-ru/scripts/utr-lint.py <<'EOF'
    текст для проверки
    EOF
    ```
@@ -121,7 +121,7 @@ Items 1–6 are mechanical: you can point at the exact word. Item 7 needs readin
 
 **Default: the rewritten text, and nothing else.** Most callers want a result they can paste into a tool description, an error string, or a prompt. Print the simplified text on its own. Do not add a preamble, a mode announcement, a violation count, a summary of changes, a rule table, or a closing offer.
 
-When you write the result to a file, the file holds the rewritten text only. Do not add a note about the rewrite, the standard, or the source file. The «Термины» section and the diagrams from «Long documents» are part of the rewritten text, not notes. The two permitted lines below go to the chat, not to the file.
+When you write the result to a file, the file holds the rewritten text only. Do not add a note about the rewrite, the standard, or the source file. The «Термины» section from «Long documents» is part of the rewritten text. The two permitted lines below go to the chat, not to the file.
 
 Two permitted additions, one line each, after the text. Omit each line when there is nothing to report:
 
