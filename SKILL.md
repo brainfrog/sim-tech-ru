@@ -1,7 +1,8 @@
 ---
 name: sim-tech-ru
 description: "Use when Russian text must be parsed without a human to resolve ambiguity — tool descriptions, error messages, inter-agent instructions, system prompts, status reports — and misreading has a real cost, or when Russian text reads as dense, bureaucratic, or easy to misparse. Applies упрощённый технический русский (УТР) from ГОСТ Р 58049-2017, the Russian counterpart of ASD-STE100. Triggers: УТР, упрощённый технический русский, ГОСТ Р 58049, перепиши однозначно, убери двусмысленность, упрости для агента, контролируемый язык, simplified technical Russian, disambiguate Russian text. Not for creative or marketing copy. For human-facing prose clean-up use slop-stop."
-version: 0.1.0
+metadata:
+  version: "0.1.1"
 ---
 
 # Simplified Technical Russian (УТР, ГОСТ Р 58049-2017)
